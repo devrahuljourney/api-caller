@@ -1,0 +1,5 @@
+[functions.tripjack-hotel-proxy]
+verify_jwt = false
+
+[functions.tripjack-playground]
+verify_jwt = false

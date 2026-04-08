@@ -1,0 +1,9 @@
+{
+  "name": "tripjack-local-tester",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "local": "node tripjack-local-proxy.mjs",
+    "supabase:local": "bash ./start-supabase-local.sh"
+  }
+}
